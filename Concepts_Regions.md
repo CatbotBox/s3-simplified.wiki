@@ -1,6 +1,6 @@
 # Region Concepts
 
-A **region** is a container that holds [buckets](Buckets.md). A region corresponds a geographical area. Think of a
+A **region** is a container that holds [buckets](Concepts_Buckets.md). A region corresponds a geographical area. Think of a
 region as a disk drive that contains folders, which are the buckets. You can choose the region where buckets are stored.
 Each region is designed to be isolated from others to provide fault tolerance, low latency, and compliance with local
 regulations. AWS has multiple regions spread across the world, and each region consists of multiple Availability Zones (

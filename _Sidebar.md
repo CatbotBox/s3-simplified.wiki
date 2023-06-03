@@ -3,12 +3,12 @@
 - [Installation](/Get%20Started/Installation.md)
 - [Configuration](/Get%20Started/Configuration.md)
 
-[Concepts](/Concepts/index.md)
+[Concepts](/Concepts.md)
 
-- [Buckets](/Concepts/Buckets.md)
-- [Regions](/Concepts/Regions.md)
-- [Objects](/Concepts/Objects.md)
-- [Keys](/Concepts/Keys.md)
-- [Metadata](/Concepts/Metadata.md)
+- [Buckets](/Concepts_Buckets.md)
+- [Regions](/Concepts_Regions.md)
+- [Objects](/Concepts_Objects.md)
+- [Keys](/Concepts_Keys.md)
+- [Metadata](/Concepts_Metadata.md)
 
 [Examples](/Examples.md)
