@@ -1,7 +1,7 @@
-[Get Started](https://github.com/catcd1w3r5/s3-simplified/wiki/Get%20Started/index)
+[Get Started](https://github.com/catcd1w3r5/s3-simplified/wiki/GetingStarted)
 
-- [Installation](https://github.com/catcd1w3r5/s3-simplified/wiki/Get%20Started/Installation)
-- [Configuration](https://github.com/catcd1w3r5/s3-simplified/wiki/Get%20Started/Configuration)
+- [Installation](https://github.com/catcd1w3r5/s3-simplified/wiki/GetingStarted_Installation)
+- [Configuration](https://github.com/catcd1w3r5/s3-simplified/wiki/GetingStarted_Configuration)
 
 [Concepts](https://github.com/catcd1w3r5/s3-simplified/wiki/Concepts)
 
