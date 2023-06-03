@@ -1,10 +1,10 @@
 # Bucket Concepts
 
-A **bucket** is a container that holds [objects](Concepts_Objects.md), which are the fundamental units
+A **bucket** is a container that holds [objects](Concepts_Objects), which are the fundamental units
 of data storage in S3. Think of a bucket as a top-level folder or directory where you can store and organize your files,
 documents, images, videos, or any other type of data.
 
-Collection of buckets are stored in a [region](Concepts_Regions.md), which is a geographical area. You can choose the region
+Collection of buckets are stored in a [region](Concepts_Regions), which is a geographical area. You can choose the region
 where buckets are stored. The region contains methods that you can use to create, destroy, and access the buckets.
 These include the following common methods:
 

@@ -23,7 +23,7 @@ region: Regions,
 
 ### Properties
 
-- `region`: The AWS region to fetch the bucket from. See [`Regions`](../types.md#Region).
+- `region`: The AWS region to fetch the bucket from. See [`Regions`](../types#Region).
 
 ## CredentialsConfig
 

@@ -1,7 +1,7 @@
 # Object Concepts
 
 Objects are the fundamental units of storage. They represent the actual data that you
-store within a [bucket](Concepts_Buckets.md). An object can be any file, document, image, video, or any other type of data that
+store within a [bucket](Concepts_Buckets). An object can be any file, document, image, video, or any other type of data that
 you want to store and manage in S3.
 
 Objects consist of the following:
